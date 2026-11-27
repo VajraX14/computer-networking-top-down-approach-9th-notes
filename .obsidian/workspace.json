@@ -4,33 +4,33 @@
     "type": "split",
     "children": [
       {
-        "id": "87a9a5c7c9b79ca8",
+        "id": "9d44434a12968af0",
         "type": "tabs",
-        "dimension": 52.46073298429319,
+        "dimension": 58.96346644010195,
         "children": [
           {
-            "id": "abcf06e74c554899",
+            "id": "d69f00c02718ed65",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chap 1 Master Notes.md",
+                "file": "Chapter-03-Transport-Layer.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chap 1 Master Notes"
+              "title": "Chapter-03-Transport-Layer"
             }
           }
         ]
       },
       {
-        "id": "1dcffcb8fed0edfe",
+        "id": "a9ffb5dd9b40173c",
         "type": "tabs",
-        "dimension": 47.539267015706805,
+        "dimension": 41.03653355989805,
         "children": [
           {
-            "id": "ebb7205ef10075f0",
+            "id": "756cba8725cc425c",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -105,8 +105,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 220.171875,
-    "collapsed": true
+    "width": 220.171875
   },
   "right": {
     "id": "ff420daeaa6f432a",
@@ -122,7 +121,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Chap 1 Master Notes.md",
+                "file": "Chapter-02-Application-Layer.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -211,18 +210,31 @@
       "bases:Create new base": false
     }
   },
-  "active": "abcf06e74c554899",
+  "active": "756cba8725cc425c",
   "lastOpenFiles": [
+    "Chapter-03-Transport-Layer.md",
     "pastes.md",
-    "Chap 1 Master Notes.md",
-    "Pasted image 20261103205527.png",
-    "Chapter-01-Revision-Tracker.md",
+    "Chapter-02-Application-Layer.md",
+    "Chapter-01-Computer Networks-&-Internet.md",
     "README.md",
+    "Chap 1 Master Notes.md",
+    "uiBEfIEemlHpt9WHJ5mDp7dVcmZNXuUuwVi5guIbRHirI8xJRFxCnwCzWcO4Pd4w6uKlBlqDFj1eskORFam7uFb-yA5_Gzkn7gfW6As9R8KSWEhgHHtzPH9h3RxHxo28MKhPmkdG70CTr9-LKmitFt1oU93Js5d0p7Ddtb00a7lThX8qogB61robOWOJOpyz.jpeg",
+    "sdad.md",
+    "Rahul and Priya’s Email Flow.png",
+    "QHkt0PqDNfyosAO1WYDWES-Y99KivkbA6n4tNXzmRufpPau1uoyv7clm52GWqzSreCWUB1DeGfWjDzRfCoQ6CwxZaeRC5uXnMOSiAseXFx9WstMkbzPvsznoafDZj3VCCVr3Oiz2Hu3gPJ-KzZx5SogKydh19eJFKYBdW6dJD8CcnKSG-4efNwWtTMShuxWk 1.jpeg",
+    "QHkt0PqDNfyosAO1WYDWES-Y99KivkbA6n4tNXzmRufpPau1uoyv7clm52GWqzSreCWUB1DeGfWjDzRfCoQ6CwxZaeRC5uXnMOSiAseXFx9WstMkbzPvsznoafDZj3VCCVr3Oiz2Hu3gPJ-KzZx5SogKydh19eJFKYBdW6dJD8CcnKSG-4efNwWtTMShuxWk.jpeg",
+    "Internet Email Architecture and Flow.png",
+    "FKMeeMVgQ6UBVDqLsUH1NlPeVx6kWLKaR8yWm-xCt3kvjj0Vgovdkz5jn5ylp7UVKD6dQxqB9fVRvudygavLMnWYOgHes-AeGTxEAQuTkD0h2jE40lfOw9wwT9RRNszAAOTmMbNRBsG4cgCTsgxxaib8G1eAGqaJs7VWJInA_uYeSp5Ua5NyFSEXC2DrXB2x.jpeg",
+    "ExF8b2I0oQ8iICZ6x06fh1l6vhNeIB-ldjUoqxu_tabACzj40Ss_96WoGTApbg7jFM77BFtHsHdvSZA3AOAxeJhSRro0aUa9FX1aFHFGq-Q7FQV2793qVHhCdIyl9gfrbeLWQyLRIQNFky1j9ZgPC1l9ETgY5qOyXmAJGmqf-x8Ekc-9bC4NSb-H7L_BIytH.jpeg",
+    "DAifPUYqVPHSjFqhcgCbjOaz9LeITWBZPr8foxstCxzKR8AzeWJuXKxOiZoSgukyFviG9_eDVZ4p1TeXLuHniFNmDJEJSyj_kGuTrc4DeZQACSaJiabf12pKHTgWgYynXzG5nsbM4zEhA_PC0XAXcmLD4DPc2iYVaUASLN98W0K3TTfAnEpXMe9KueOZaxlC.jpeg",
+    "D8fTqF-5Rwa4aJn_WmVjpVCpIPWwhuEanolfhnzAxajnQoyW8pVZFjWzy0155eNP003GiosyyC7BPd1Pfr60qYco9H43CKPTNJKdAhRrCux48fZMg6yw7uVWx8_rFoq_K0v-2ZA0487QJD7r3kJyHPtEONjbwPzkcklIfHTrtDUxFz0JtVGtxhIsy7qodfMp.jpeg",
+    "file:/Users/samridh/Downloads/Obsidian_Chapter_1_Kit/Computer%20Networking/01%20-%20Introduction/00%20-%20Chapter%201%20Dashboard.md",
+    "file:/Users/samridh/Downloads/Obsidian_Chapter_1_Kit/Computer Networking/01 - Introduction/02 - Concept Map.md",
+    "file:/Users/samridh/Downloads/Obsidian_Chapter_1_Kit/Computer Networking/Dictionary/06 - Networking Dictionary.md",
+    "Pasted image 20261103205527.png",
     "Chapter-06-Link-Layer-and-LANs.md",
     "Chapter-05-Network-Layer-Control-Plane.md",
     "Chapter-04-Network-Layer-Data-Plane.md",
-    "Chapter-03-Transport-Layer.md",
-    "Chapter-02-Application-Layer.md",
     "Chapter 1: Computer Networks and the Internet.md"
   ]
 }

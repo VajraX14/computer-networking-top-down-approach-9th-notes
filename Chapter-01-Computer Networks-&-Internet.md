@@ -31,37 +31,35 @@ CHAPTER 1: COMPUTER NETWORKS AND THE INTERNET
        └── Actions on Message Transmission / Reception
 
 2. THE NETWORK EDGE
-├── 2.1 Participants
-│   ├── End Systems / Hosts
-│   ├── Clients vs. Servers
-│   └── Data Centers
-│
-├── 2.2 Access Networks
-│   ├── Wired Access
-│   │   ├── DSL
-│   │   ├── Cable / HFC
-│   │   ├── FTTH
-│   │   └── Ethernet
-│   │
-│   └── Wireless Access
-│       ├── Wi-Fi
-│       ├── 4G / 5G Cellular
-│       ├── 5G Fixed Wireless
-│       └── Satellite Internet
-│
-└── 2.3 Physical Media
-    ├── Guided Media
-    │   ├── Twisted-Pair Copper
-    │   ├── Coaxial Cable
-    │   └── Fiber Optics
-    │
-    └── Unguided Media
-        ├── Terrestrial Radio
-        └── Satellite Radio
+	├── 2.1 Participants
+	│   ├── End Systems / Hosts
+	│   ├── Clients vs. Servers
+	│   └── Data Centers
+	│
+	├── 2.2 Access Networks
+	│   ├── Wired Access
+	│   │   ├── DSL
+	│   │   ├── Cable / HFC
+	│   │   ├── FTTH
+	│   │   └── Ethernet
+	│   │
+	│   └── Wireless Access
+	│       ├── Wi-Fi
+	│       ├── 4G / 5G Cellular
+	│       ├── 5G Fixed Wireless
+	│       └── Satellite Internet
+	│
+	└── 2.3 Physical Media
+	    ├── Guided Media
+	    │   ├── Twisted-Pair Copper
+	    │   ├── Coaxial Cable
+	    │   └── Fiber Optics
+	    │
+	    └── Unguided Media
+	        ├── Terrestrial Radio
+	        └── Satellite Radio
 
-
-
-4. THE NETWORK CORE (Infrastructure)
+3. THE NETWORK CORE (Infrastructure)
    ├── Packet Switching
    │   ├── Store-and-Forward Transmission (L / R)
    │   ├── Output Buffers & Queuing
@@ -73,7 +71,7 @@ CHAPTER 1: COMPUTER NETWORKS AND THE INTERNET
    │   └── Forwarding (Local Table Lookup) vs. Routing (Global Path Calculation)
    └── Network of Networks (Access ISPs, Regional ISPs, Tier-1 ISPs, IXPs, Content Provider Networks)
 
-5. PERFORMANCE METRICS
+4. PERFORMANCE METRICS
    ├── Nodal Delay: d_nodal = d_proc + d_queue + d_trans + d_prop
    │   ├── Transmission Delay (d_trans = L / R) [Bandwidth-bound]
    │   └── Propagation Delay (d_prop = d / s) [Distance-bound]
@@ -81,17 +79,20 @@ CHAPTER 1: COMPUTER NETWORKS AND THE INTERNET
    ├── Throughput & The Bottleneck Link
    └── Diagnostic Tools (Traceroute)
 
-6. PROTOCOL LAYERING & ARCHITECTURE
+5. PROTOCOL LAYERING & ARCHITECTURE
    ├── The 5-Layer Internet Stack (Application, Transport, Network, Link, Physical)
    ├── OSI 7-Layer Comparison (Presentation & Session Layers)
    ├── Protocol Data Units (Message → Segment → Datagram → Frame → Bits)
    ├── Encapsulation & Decapsulation (Headers + Payload)
    └── Architectural Principles (End-to-End Argument & IP Hourglass)
 
-7. BROADER CONTEXT
+6. BROADER CONTEXT
    ├── Networks Under Attack (Malware, Botnets, DoS/DDoS, Packet Sniffing, IP Spoofing)
    └── Historical Evolution (ARPAnet 1969 → TCP/IP → NSFNET → WWW 1990s → Cloud/5G Today)
+
 ```
+
+
 
 # 1. What Is the Internet?
 The Internet can be described from two distinct, complementary angles: as a collection of physical hardware and software components, or as a service infrastructure for applications.
@@ -1052,12 +1053,108 @@ A Protocol Data Unit (PDU) is the data unit exchanged or processed at a particul
 - **Decapsulation:** Processing and removing protocol control information as data moves up the stack.
 - **PDU:** The data unit associated with a particular protocol layer.
 
-# 6. Networks Under Attack
+# 6. NETWORKS UNDER ATTACK
 
-- **Malware Consequences:** Malware can have severe consequences, including file deletion, data theft (e.g., passwords and personal information), and turning compromised hosts into part of botnets used for malicious purposes.
-- **Self Replicating Malware:** Many malware types are self replicating, meaning they can infect one host and then spread to other hosts over the Internet, leading to exponential growth in infections.
-- **Types of DoS Attacks:** DoS attacks can be categorized into three types: `vulnerability attacks`, `bandwidth flooding`, and `connection flooding`. These attacks disrupt services or crash hosts.
-- **Distributed DoS (DDoS) Attacks**: In a DDoS attack, attackers control multiple sources to launch attacks, making them harder to detect and defend against.
-- **Cryptography Defense**: Cryptography is one of the defenses against packet sniffing. It can help secure communication channels and protect against eavesdropping.
-- **IP Spoofing**: Attackers can forge source addresses on packets, allowing them to masquerade as someone else. This is known as IP spoofing and presents a security challenge.
-- **End Point Authentication**: To address IP spoofing and ensure message authenticity, end point authentication mechanisms are needed. These mechanisms verify the source of messages.
+The Internet connects millions of devices and networks that do not necessarily trust one another. This creates opportunities for attackers to compromise hosts, disrupt services, intercept communications and impersonate other systems.
+
+## 6.1 Malware
+
+**Malware (Malicious Software)** refers to software designed to damage, disrupt, exploit or gain unauthorised access to computer systems.
+
+### Self-Replicating Malware
+
+- Some malware is self-replicating, meaning it can reproduce and spread from one infected host to another.
+- It can spread across networks and infect additional systems.
+- Rapid propagation can result in a large number of compromised hosts.
+
+### Botnets
+
+- A **botnet** is a collection of compromised devices controlled remotely by an attacker.
+- Individual compromised devices are often called bots or zombies.
+- Attackers can use botnets to distribute spam, steal information or launch Distributed Denial-of-Service (DDoS) attacks.
+
+---
+
+## 6.2 Denial-of-Service (DoS) Attacks
+
+A **Denial-of-Service (DoS) attack** attempts to make a network, server or service unavailable to legitimate users.
+
+### Types of DoS Attacks
+
+**1. Vulnerability Attacks**
+
+- Exploit vulnerabilities in software or network protocols.
+- May cause a system or application to crash or behave incorrectly.
+- Can disrupt service without necessarily overwhelming the network with traffic.
+
+**2. Bandwidth Flooding**
+
+- Overwhelms the victim's network connection with excessive traffic.
+- Consumes available bandwidth.
+- Prevents legitimate traffic from reaching the destination.
+
+**3. Connection Flooding**
+
+- Creates excessive connection requests or connections.
+- Consumes server resources, such as connection state, memory and processing capacity.
+- Prevents the server from handling legitimate users.
+
+### Distributed Denial-of-Service (DDoS)
+
+- A **DDoS attack** is a DoS attack launched from multiple compromised devices or sources.
+- Attackers may use botnets to generate traffic simultaneously.
+- Distributed traffic makes the attack harder to filter based on a single source.
+- The objective is to exhaust the victim's bandwidth or system resources, disrupting service availability.
+
+---
+
+## 6.3 Packet Sniffing
+
+**Packet sniffing** is the process of capturing and examining copies of packets travelling through a network.
+
+- A packet sniffer observes network traffic to collect information.
+- It is generally a **passive attack** because the attacker monitors communication without necessarily modifying or disrupting it.
+- Unencrypted traffic may expose sensitive information, such as passwords or messages.
+- Wireless networks can be particularly vulnerable because radio transmissions may be received by nearby devices.
+- Passive sniffing can be difficult to detect because the attacker does not need to alter network traffic.
+
+### Cryptography as a Defence
+
+- Cryptography helps protect communication against eavesdropping.
+- Encryption converts readable data (plaintext) into an unreadable form (ciphertext).
+- An attacker may capture encrypted packets but cannot readily understand their contents without the required decryption key.
+- Encryption protects data confidentiality, but does not necessarily hide all communication metadata.
+
+---
+
+## 6.4 IP Spoofing and Endpoint Authentication
+
+### IP Spoofing
+
+- **IP spoofing** is the act of forging the source IP address in a packet.
+- The packet is made to appear as though it originated from another host.
+- Attackers may use spoofed addresses to hide their origin or impersonate another system.
+- The source IP address alone cannot establish the actual identity of the sender.
+
+### Endpoint Authentication
+
+- **Endpoint authentication** verifies the identity of a communicating endpoint.
+- It helps a receiver establish that it is communicating with the intended entity.
+- Authentication mechanisms can use cryptographic techniques to verify identity.
+- IP addresses alone should not be treated as proof of identity.
+
+**Important distinction:**
+
+- IP spoofing: Falsifying the claimed source IP address.
+- Endpoint authentication: Verifying the identity of the communicating entity.
+
+---
+
+
+## 6.5 Master Conceptual Distinctions
+
+- **DoS vs. DDoS:** DoS describes the denial-of-service objective; DDoS achieves it through multiple distributed sources.
+- **Packet Sniffing vs. IP Spoofing:** Sniffing observes network traffic; spoofing falsifies source-address information.
+- **Encryption vs. Authentication:** Encryption protects confidentiality; authentication verifies identity.
+- **Malware vs. Botnet:** Malware is malicious software; a botnet is a network of compromised devices controlled by an attacker.
+

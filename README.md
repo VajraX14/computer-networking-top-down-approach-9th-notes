@@ -7,7 +7,7 @@ Notes based on *Computer Networking: A Top-Down Approach*, 9th Edition, by James
 
 ### Chapter Trackers
 
-1. [Chapter 1: Computer Networks and the Internet](Chapter-01-Revision-Tracker.md)
+1. [Chapter 1: Computer Networks and the Internet](Chapter-01-Computer%20Networks-&-Internet.md)
 2. [Chapter 2: Application Layer](Chapter-02-Application-Layer.md)
 3. [Chapter 3: Transport Layer](Chapter-03-Transport-Layer.md)
 4. [Chapter 4: Network Layer (Data Plane)](Chapter-04-Network-Layer-Data-Plane.md)
