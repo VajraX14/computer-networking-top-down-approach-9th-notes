@@ -939,7 +939,7 @@ HTTP uses TCP (HTTP/1.1 and HTTP/2) to establish communication between clients a
 - **Advantage:** Reduces repeated TCP connection-establishment overhead, improving communication efficiency.
 #### Comparison
 
-![[QHkt0PqDNfyosAO1WYDWES-Y99KivkbA6n4tNXzmRufpPau1uoyv7clm52GWqzSreCWUB1DeGfWjDzRfCoQ6CwxZaeRC5uXnMOSiAseXFx9WstMkbzPvsznoafDZj3VCCVr3Oiz2Hu3gPJ-KzZx5SogKydh19eJFKYBdW6dJD8CcnKSG-4efNwWtTMShuxWk 1.jpeg]]
+![Persistent versus non-persistent HTTP connections](Diagrams/http-persistent-vs-non-persistent-comparison.jpeg)
 
 | Feature            | Non-Persistent HTTP | Persistent HTTP             |
 | ------------------ | ------------------- | --------------------------- |
@@ -1515,7 +1515,7 @@ Every mail server runs both:
 
 Consider Rahul sending an e-mail to Priya.
 
-![[Rahul and Priya’s Email Flow.png]]
+![Email delivery flow from Rahul to Priya](Diagrams/email-flow-rahul-to-priya.png)
 
 
 ### Stage 1: Submission
@@ -1568,7 +1568,7 @@ SMTP is the principal application-layer protocol for Internet e-mail.
 - Supports persistent TCP connections.
 - Older than HTTP; its original RFC dates back to 1982.
 
-![[Internet Email Architecture and Flow.png]]
+![SMTP architecture and message flow](Diagrams/smtp-architecture-and-flow.png)
 ### 3.1 Connection and Handshaking
 
 1. **TCP connection:** The SMTP client connects to port 25 of the receiving server.
@@ -1762,7 +1762,7 @@ DNS rotation is also used for multiple mail servers.
 
 ### 3. How DNS Resolution Works
 
-![[D8fTqF-5Rwa4aJn_WmVjpVCpIPWwhuEanolfhnzAxajnQoyW8pVZFjWzy0155eNP003GiosyyC7BPd1Pfr60qYco9H43CKPTNJKdAhRrCux48fZMg6yw7uVWx8_rFoq_K0v-2ZA0487QJD7r3kJyHPtEONjbwPzkcklIfHTrtDUxFz0JtVGtxhIsy7qodfMp.jpeg]]
+![DNS resolution process](Diagrams/dns-resolution-flow.jpeg)
 When an application needs an IP address:-
 
 1. The browser extracts the hostname from the URL.
@@ -1786,7 +1786,7 @@ A single central DNS server would create four problems:
 
 ### 3.2 DNS Server Hierarchy
 
-![[DAifPUYqVPHSjFqhcgCbjOaz9LeITWBZPr8foxstCxzKR8AzeWJuXKxOiZoSgukyFviG9_eDVZ4p1TeXLuHniFNmDJEJSyj_kGuTrc4DeZQACSaJiabf12pKHTgWgYynXzG5nsbM4zEhA_PC0XAXcmLD4DPc2iYVaUASLN98W0K3TTfAnEpXMe9KueOZaxlC.jpeg]]
+![DNS server hierarchy](Diagrams/dns-server-hierarchy.jpeg)
 There are three main categories of hierarchical DNS servers:
 1. **Root DNS Servers:** Provide IP addresses of the appropriate Top-Level Domain (TLD) servers.
 2. **TLD DNS Servers:** Handle domains such as `.com`, `.org`, `.edu` and country-code domains such as `.in`. They provide information about authoritative DNS servers.
@@ -1805,7 +1805,7 @@ A local DNS server is important but does not strictly belong to the root–TLD�
 
 ### 3.3 Recursive vs. Iterative Queries
 
-![[FKMeeMVgQ6UBVDqLsUH1NlPeVx6kWLKaR8yWm-xCt3kvjj0Vgovdkz5jn5ylp7UVKD6dQxqB9fVRvudygavLMnWYOgHes-AeGTxEAQuTkD0h2jE40lfOw9wwT9RRNszAAOTmMbNRBsG4cgCTsgxxaib8G1eAGqaJs7VWJInA_uYeSp5Ua5NyFSEXC2DrXB2x.jpeg]]
+![Recursive versus iterative DNS queries](Diagrams/dns-recursive-vs-iterative-queries.jpeg)
 
 <img src="https://lh3.googleusercontent.com/pw/ADCreHcDzbK4FY8RExEyQO82XsXu_OFQXOqMXfJx6q8TO_Tx4wYRJt9WaiktQr-4bF482giEXJmGfkLMszdS7Ufn_sjYphuuVOdpKVn7RI6laoHLFKiPUtFpU_kOUnZ_UJN7NjeJdt5Bp65KPlNKkiEpFrIF=w1708-h1044-s-no" width="780" height="520">
 
@@ -1828,7 +1828,7 @@ The queries from the local DNS server to the root, TLD and authoritative servers
 **Textbook example:** An uncached lookup involves four queries and four replies, making a total of eight DNS messages. If an additional intermediate DNS server is involved, the total can increase to ten messages.
 
 ### 3.4 DNS Caching
-![[uiBEfIEemlHpt9WHJ5mDp7dVcmZNXuUuwVi5guIbRHirI8xJRFxCnwCzWcO4Pd4w6uKlBlqDFj1eskORFam7uFb-yA5_Gzkn7gfW6As9R8KSWEhgHHtzPH9h3RxHxo28MKhPmkdG70CTr9-LKmitFt1oU93Js5d0p7Ddtb00a7lThX8qogB61robOWOJOpyz.jpeg]]
+![DNS caching](Diagrams/dns-caching.jpeg)
 DNS servers cache resource records received in replies.
 
 If the same hostname is queried again while its record remains cached, the DNS server can return the IP address without contacting other DNS servers.
@@ -1888,7 +1888,7 @@ DNS has two message types:
 
 Both use the same format.
 
-![[ExF8b2I0oQ8iICZ6x06fh1l6vhNeIB-ldjUoqxu_tabACzj40Ss_96WoGTApbg7jFM77BFtHsHdvSZA3AOAxeJhSRro0aUa9FX1aFHFGq-Q7FQV2793qVHhCdIyl9gfrbeLWQyLRIQNFky1j9ZgPC1l9ETgY5qOyXmAJGmqf-x8Ekc-9bC4NSb-H7L_BIytH.jpeg]]
+![DNS message format](Diagrams/dns-message-format.jpeg)
 ### 5.1 Header (First 12 Bytes)
 
 Contains:
